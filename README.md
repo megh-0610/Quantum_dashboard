@@ -1,143 +1,190 @@
-### Quantum Dashboard
+# Quantum Dashboard
 
------
+---
 
-### **Overview**
+## Overview
 
-Quantum Dashboard is a web-based application developed to simplify and visualize quantum computing operations using Qiskit and FastAPI. The dashboard provides an interactive interface where users can experiment with quantum circuits, monitor qubit states, and explore basic quantum computing concepts in a user-friendly way.
+Quantum Dashboard is a web-based application developed to simplify and visualize quantum computing operations using Qiskit and FastAPI. The dashboard provides an interactive interface where users can monitor quantum jobs, explore quantum computing concepts, and interact with IBM Quantum services through a clean and user-friendly interface.
 
-The project combines frontend visualization with backend quantum processing to create a simple and educational quantum computing platform.
+The project combines a lightweight HTML frontend with a FastAPI backend powered by Qiskit to create an interactive quantum computing dashboard.
 
------
+---
 
-### **Features**
+## 🌐 Live Demo
 
-* **Quantum Circuit Simulation**: Simulate and execute quantum circuits using Qiskit.
-* **Interactive Dashboard**: Clean and responsive interface for managing quantum operations.
-* **Qubit Visualization**: View and understand qubit states and circuit behavior.
-* **FastAPI Backend**: High-performance backend API for handling quantum operations.
-* **Real-time Processing**: Execute quantum functions dynamically from the dashboard.
-* **Educational Purpose**: Helps beginners understand fundamental quantum computing concepts.
+### Frontend (Dashboard)
 
------
+**https://rainbow-truffle-cb4852.netlify.app**
 
-### **Project Structure**
+### Backend API
 
-The project structure is organized into frontend and backend sections for better maintainability and development.
+**https://quantum-dashboard-3504.onrender.com**
 
-```bash
-quantum-dashboard/
-├── .venv/
-├── frontend/
-│   └── index.html
+### API Documentation (Swagger UI)
+
+**https://quantum-dashboard-3504.onrender.com/docs**
+
+---
+
+## Features
+
+- Interactive Quantum Dashboard
+- IBM Quantum Runtime Integration
+- Quantum Job Monitoring
+- Real-time Backend Communication
+- FastAPI REST API
+- Responsive HTML Frontend
+- Qiskit-powered Quantum Operations
+- API Documentation using Swagger UI
+
+---
+
+## Project Structure
+
+```text
+Quantum_dashboard/
+│
 ├── backend/
-│   ├── __pycache__/
 │   ├── main.py
-│   ├── requirements.txt
-├── README.md
+│   └── requirements.txt
+│
+├── frontend/
+│   ├── final.html
+│   └── _redirects
+│
+└── README.md
 ```
 
-* **`frontend/`**: Contains the frontend files built using HTML and CSS for the dashboard interface.
-* **`backend/`**: Contains the FastAPI server and quantum processing logic implemented using Python and Qiskit.
-* **`.venv/`**: Stores the Python virtual environment and installed dependencies required for the project.
-* **`__pycache__/`**: Automatically generated Python cache files created during execution.
-* **`README.md`**: Documentation file for the project.
+### Folder Description
 
------
+- **frontend/** – Contains the HTML dashboard and Netlify redirect configuration.
+- **backend/** – Contains the FastAPI application and quantum processing logic.
+- **README.md** – Project documentation.
 
-### **Getting Started**
+---
 
-Follow these steps to run the project locally.
+## Running the Project Locally
 
-#### **Prerequisites**
+### Prerequisites
 
-* Python 3.8+
-* Qiskit
-* FastAPI
-* Git
+- Python 3.8+
+- Git
+- FastAPI
+- Qiskit
 
------
+---
 
-### **Backend Setup**
+## Backend Setup
 
-1. Navigate to backend folder
+Navigate to the backend folder:
 
 ```bash
 cd backend
 ```
 
-2. Create virtual environment
+Create a virtual environment:
 
 ```bash
 python -m venv .venv
 ```
 
-3. Activate virtual environment
+Activate the virtual environment.
 
-#### Windows
+### Windows
 
 ```bash
 .venv\Scripts\activate
 ```
 
-#### Linux/Mac
+### Linux / macOS
 
 ```bash
 source .venv/bin/activate
 ```
 
-4. Install dependencies
+Install the dependencies:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-5. Run FastAPI server
+Run the FastAPI server:
 
 ```bash
 uvicorn main:app --reload
 ```
 
-The backend server starts at:
+The backend will be available at:
 
-```bash
+```
 http://localhost:8000
 ```
 
------
+---
 
-### **Frontend Setup**
+## Frontend Setup
 
-1. Navigate to frontend folder.
-2. Open `index.html` in your browser.
-3. The frontend connects with the FastAPI backend.
+1. Open the `frontend` folder.
+2. Open `final.html` in your browser.
+3. Ensure the `BASE_URL` points to:
 
------
+```javascript
+https://quantum-dashboard-3504.onrender.com
+```
 
-### **Usage**
+---
 
-* Open the dashboard in browser.
-* Create or simulate quantum circuits.
-* Explore qubit states and operations.
-* Interact with backend quantum processing features.
+## Deployment
 
------
+### Frontend
 
-### **Technologies Used**
+Hosted on **Netlify**
 
-* Python
-* FastAPI
-* Qiskit
-* HTML
-* CSS
-* Git & GitHub
+```
+https://rainbow-truffle-cb4852.netlify.app
+```
 
------
+### Backend
 
-### **Acknowledgments**
+Hosted on **Render**
 
-* Qiskit — For providing quantum computing tools and simulators.
-* FastAPI — For backend API development.
-* IBM Quantum — Inspiration and quantum ecosystem support.
+```
+https://quantum-dashboard-3504.onrender.com
+```
 
-------
+---
+
+## Usage
+
+1. Open the live dashboard.
+2. Connect using your IBM Quantum credentials.
+3. Monitor quantum jobs.
+4. View quantum execution details.
+5. Explore quantum backend information.
+
+---
+
+## Technologies Used
+
+- Python
+- FastAPI
+- Qiskit IBM Runtime
+- HTML
+- CSS
+- JavaScript
+- Git
+- GitHub
+- Netlify
+- Render
+
+---
+
+## Acknowledgments
+
+- IBM Quantum
+- Qiskit
+- FastAPI
+- Netlify
+- Render
+
+---
